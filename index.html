@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. A. P. J. Abdul Kalam — A Tribute</title>
+<meta name="description" content="A tribute to Dr. A. P. J. Abdul Kalam, the Missile Man of India, scientist, teacher and 11th President of India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="star-field" id="starField" aria-hidden="true"></div>
+
+<nav class="topnav" id="topnav" aria-label="Primary">
+  <a href="#hero" class="topnav__brand">A·P·J</a>
+  <button class="topnav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="topnav__links" id="navLinks">
+    <li><a href="#about">Life</a></li>
+    <li><a href="#timeline">Trajectory</a></li>
+    <li><a href="#achievements">Honours</a></li>
+    <li><a href="#quotes">Words</a></li>
+    <li><a href="#books">Books</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#legacy">Legacy</a></li>
+  </ul>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="hero">
+  <div class="hero__sky" aria-hidden="true">
+    <div class="hero__trail" id="heroTrail"></div>
+  </div>
+  <div class="hero__content">
+    <p class="hero__eyebrow fade-in">Rameswaram, 1931 — Rameswaram, 2015</p>
+    <h1 class="hero__title">
+      <span class="fade-in">Dr. A. P. J.</span>
+      <span class="hero__title-accent fade-in">Abdul Kalam</span>
+    </h1>
+    <p class="hero__subtitle fade-in">Missile Man of India&ensp;•&ensp;Scientist&ensp;•&ensp;Teacher&ensp;•&ensp;Visionary</p>
+    <blockquote class="hero__quote fade-in">
+      “Dream, dream, dream. Dreams transform into thoughts and thoughts result in action.”
+    </blockquote>
+    <a href="#about" class="btn btn--ghost fade-in" id="exploreBtn">
+      <span>Explore his life</span>
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1v11M2 7l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+  <figure class="hero__portrait fade-in">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A._P._J._Abdul_Kalam.jpg" alt="Formal portrait photograph of Dr. A. P. J. Abdul Kalam, 11th President of India" loading="eager">
+  </figure>
+</header>
+
+<main>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="section-head">
+    <p class="eyebrow">01 — The Life</p>
+    <h2>A child of the sea who reached for the stars</h2>
+  </div>
+
+  <div class="about__row">
+    <div class="about__text reveal">
+      <h3>Early Life &amp; Education</h3>
+      <p>Born on 15 October 1931 in the pilgrim town of Rameswaram, Tamil Nadu, Avul Pakir Jainulabdeen Abdul Kalam grew up in a family of modest means, selling newspapers as a boy to support his studies. A fascination with flight, sparked by watching birds over the Pamban coastline, carried him through a degree in physics and, later, aeronautical engineering at the Madras Institute of Technology — a discipline he chose against considerable odds.</p>
+    </div>
+    <figure class="about__img reveal">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A.%20P.%20J.%20Abdul%20Kalam%20in%202008.jpg" alt="Dr. Kalam photographed in 2008, later in his public life" loading="lazy">
+    </figure>
+  </div>
+
+  <div class="about__row about__row--reverse">
+    <div class="about__text reveal">
+      <h3>DRDO, ISRO &amp; the Rocket Years</h3>
+      <p>In 1958 he joined the Defence Research and Development Organisation, and by 1969 had moved to the fledgling Indian Space Research Organisation, where he served as project director for India's first indigenous Satellite Launch Vehicle, SLV-3. Its successful flight in 1980 placed the Rohini satellite in orbit and announced India as a spacefaring nation. He returned to DRDO in the 1980s to lead the Integrated Guided Missile Development Programme, fathering the Agni and Prithvi missiles and earning the name that would follow him for life: the Missile Man of India.</p>
+    </div>
+    <figure class="about__img reveal">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apj%20abdul%20kalam.JPG" alt="Portrait of Dr. Kalam from his years of public service" loading="lazy">
+    </figure>
+  </div>
+
+  <div class="about__row">
+    <div class="about__text reveal">
+      <h3>Presidency &amp; the People's President</h3>
+      <p>In 2002, with rare cross-party support, Kalam was elected the 11th President of India. He used the largely ceremonial office to do something unusual — he travelled, he taught, he wrote letters back to schoolchildren by hand, and he turned Rashtrapati Bhavan's grounds into a public garden. Indians took to calling him the People's President, a title he treasured more than any military honour.</p>
+    </div>
+    <figure class="about__img reveal about__img--quote">
+      <blockquote>"You cannot change your future, but you can change your habits, and surely your habits will change your future."</blockquote>
+    </figure>
+  </div>
+
+  <div class="about__row about__row--reverse">
+    <div class="about__text reveal">
+      <h3>Teacher to the Last</h3>
+      <p>After his term, Kalam returned to what he loved most: teaching. He lectured at IIM Shillong, IIM Ahmedabad, IIT Delhi and dozens of other institutions, insisting always on speaking directly with students rather than dignitaries. On 27 July 2015, while delivering a lecture titled "Creating a Liveable Planet Earth" at IIM Shillong, he collapsed and passed away — a final lesson taught, fittingly, in a classroom full of students.</p>
+    </div>
+    <figure class="about__img reveal">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kalam%20at%20Drmgrjanaki%20college.jpg" alt="Dr. Kalam interacting with students at a college visit" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<!-- ============ TIMELINE ============ -->
+<section class="timeline-section" id="timeline">
+  <div class="section-head">
+    <p class="eyebrow">02 — The Trajectory</p>
+    <h2>A flight path across eight decades</h2>
+  </div>
+  <div class="timeline" id="timelineTrack">
+    <div class="timeline__rail" aria-hidden="true"><div class="timeline__rail-fill" id="railFill"></div></div>
+
+    <div class="timeline__item reveal">
+      <div class="timeline__dot"></div>
+      <div class="timeline__card">
+        <span class="timeline__year">1931</span>
+        <h4>Born in Rameswaram</h4>
+        <p>Born into a boatman's family on the shores of Tamil Nadu, the youngest of five children.</p>
+      </div>
+    </div>
+    <div class="timeline__item reveal">
+      <div class="timeline__dot"></div>
+      <div class="timeline__card">
+        <span class="timeline__year">1958</span>
+        <h4>Joined DRDO</h4>
+        <p>Began his career as a scientist with the Defence Research and Development Organisation.</p>
+      </div>
+    </div>
+    <div class="timeline__item reveal">
+      <div class="timeline__dot"></div>
+      <div class="timeline__card">
+        <span class="timeline__year">1969</span>
+        <h4>Joined ISRO</h4>
+        <p>Moved to the Indian Space Research Organisation to work on satellite launch vehicles.</p>
+      </div>
+    </div>
+    <div class="timeline__item reveal">
+      <div class="timeline__dot"></div>
+      <div class="timeline__card">
+        <span class="timeline__year">1980</span>
+        <h4>SLV-3 Satellite Launch</h4>
+        <p>Led the team that placed India's Rohini satellite into orbit aboard the indigenous SLV-3.</p>
+      </div>
+    </div>
+    <div class="timeline__item reveal">
+      <div class="timeline__dot"></div>
+      <div class="timeline__card">
+        <span class="timeline__year">1998</span>
+        <h4>Pokhran-II Nuclear Tests</h4>
+        <p>Served as chief scientific adviser during India's second series of nuclear tests.</p>
+      </div>
+    </div>
+    <div class="timeline__item reveal">
+      <div class="timeline__dot"></div>
+      <div class="timeline__card">
+        <span class="timeline__year">2002</span>
+        <h4>11th President of India</h4>
+        <p>Took office on 25 July 2002, becoming widely loved as the People's President.</p>
+      </div>
+    </div>
+    <div class="timeline__item reveal">
+      <div class="timeline__dot timeline__dot--final"></div>
+      <div class="timeline__card">
+        <span class="timeline__year">2015</span>
+        <h4>Passed Away Teaching</h4>
+        <p>Died on 27 July 2015 while delivering a lecture to students at IIM Shillong.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="achievements" id="achievements">
+  <div class="section-head">
+    <p class="eyebrow">03 — The Honours</p>
+    <h2>Recognition, in service of a nation</h2>
+  </div>
+  <div class="cards-grid">
+    <article class="achieve-card reveal">
+      <span class="achieve-card__mark">✦</span>
+      <h4>Bharat Ratna</h4>
+      <p>India's highest civilian honour, awarded in 1997 for his contributions to science and the nation.</p>
+    </article>
+    <article class="achieve-card reveal">
+      <span class="achieve-card__mark">✦</span>
+      <h4>Padma Vibhushan</h4>
+      <p>Conferred in 1990 in recognition of his pioneering work in missile and space technology.</p>
+    </article>
+    <article class="achieve-card reveal">
+      <span class="achieve-card__mark">✦</span>
+      <h4>Padma Bhushan</h4>
+      <p>Awarded in 1981 for distinguished service early in his scientific career.</p>
+    </article>
+    <article class="achieve-card reveal">
+      <span class="achieve-card__mark">✦</span>
+      <h4>Missile Development Programme</h4>
+      <p>Architect of the Integrated Guided Missile Development Programme — Agni, Prithvi and beyond.</p>
+    </article>
+    <article class="achieve-card reveal">
+      <span class="achieve-card__mark">✦</span>
+      <h4>Vision 2020</h4>
+      <p>Authored a roadmap for transforming India into a developed nation through self-reliance.</p>
+    </article>
+    <article class="achieve-card reveal">
+      <span class="achieve-card__mark">✦</span>
+      <h4>India's Space Programme</h4>
+      <p>Project director of SLV-3, the launch vehicle that gave India its first orbital capability.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ QUOTES ============ -->
+<section class="quotes" id="quotes">
+  <div class="section-head">
+    <p class="eyebrow">04 — The Words</p>
+    <h2>Thoughts that still take flight</h2>
+  </div>
+  <div class="quotes__track" id="quotesTrack">
+    <blockquote class="quote-card reveal"><p>"Excellence is a continuous process and not an accident."</p></blockquote>
+    <blockquote class="quote-card reveal"><p>"All of us do not have equal talent, but all of us have an equal opportunity to develop our talents."</p></blockquote>
+    <blockquote class="quote-card reveal"><p>"If you want to shine like a sun, first burn like a sun."</p></blockquote>
+    <blockquote class="quote-card reveal"><p>"Man needs his difficulties because they are necessary to enjoy success."</p></blockquote>
+    <blockquote class="quote-card reveal"><p>"Thinking should become your capital asset, no matter whatever ups and downs you come across in your life."</p></blockquote>
+    <blockquote class="quote-card reveal"><p>"Learning gives creativity, creativity leads to thinking, thinking provides knowledge, knowledge makes you great."</p></blockquote>
+  </div>
+</section>
+
+<!-- ============ BOOKS ============ -->
+<section class="books" id="books">
+  <div class="section-head">
+    <p class="eyebrow">05 — The Words, Bound</p>
+    <h2>Five books that carry his voice</h2>
+  </div>
+  <div class="cards-grid cards-grid--books">
+    <article class="book-card reveal">
+      <div class="book-cover book-cover--1"><span>Wings of Fire</span></div>
+      <h4>Wings of Fire</h4>
+      <p>His 1999 autobiography, tracing the journey from Rameswaram to the launch pad and beyond.</p>
+    </article>
+    <article class="book-card reveal">
+      <div class="book-cover book-cover--2"><span>Ignited Minds</span></div>
+      <h4>Ignited Minds</h4>
+      <p>A call to India's youth to dream boldly and channel ambition into nation-building.</p>
+    </article>
+    <article class="book-card reveal">
+      <div class="book-cover book-cover--3"><span>India 2020</span></div>
+      <h4>India 2020</h4>
+      <p>A vision document outlining a roadmap for India to become a developed nation.</p>
+    </article>
+    <article class="book-card reveal">
+      <div class="book-cover book-cover--4"><span>Turning Points</span></div>
+      <h4>Turning Points</h4>
+      <p>A sequel memoir reflecting on his years in the presidency and beyond.</p>
+    </article>
+    <article class="book-card reveal">
+      <div class="book-cover book-cover--5"><span>My Journey</span></div>
+      <h4>My Journey</h4>
+      <p>Reflections on transformative moments that shaped a scientist into a statesman.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="section-head">
+    <p class="eyebrow">06 — The Gallery</p>
+    <h2>Moments across a public life</h2>
+  </div>
+  <div class="gallery__grid">
+    <figure class="gallery__item reveal gallery__item--tall">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/APJ%20Abdul%20Kalam%20Speech.JPG" alt="Dr. Kalam delivering a public speech" loading="lazy">
+      <figcaption>Public speeches</figcaption>
+    </figure>
+    <figure class="gallery__item reveal">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A.%20P.%20J.%20Abdul%20Kalam%20(24207908030).jpg" alt="Dr. Kalam in a presidential moment" loading="lazy">
+      <figcaption>Presidential moments</figcaption>
+    </figure>
+    <figure class="gallery__item reveal">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20A.P.J%20Abdul%20Kalam%20(4048070416).jpg" alt="Dr. Kalam at an award ceremony" loading="lazy">
+      <figcaption>Award ceremonies</figcaption>
+    </figure>
+    <figure class="gallery__item reveal">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/APJ%20KALAM%20ABDUL.JPG" alt="Dr. Kalam engaged in scientific work" loading="lazy">
+      <figcaption>Scientific work</figcaption>
+    </figure>
+    <figure class="gallery__item reveal gallery__item--tall">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A.%20P.%20J.%20Abdul%20Kalam%20(24503467165).jpg" alt="Dr. Kalam with students" loading="lazy">
+      <figcaption>With students</figcaption>
+    </figure>
+    <figure class="gallery__item reveal">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kalam%20at%20Drmgrjanaki%20college.jpg" alt="Dr. Kalam visiting a college campus" loading="lazy">
+      <figcaption>Campus visits</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ LEGACY ============ -->
+<section class="legacy" id="legacy">
+  <div class="legacy__inner">
+    <div class="section-head section-head--center">
+      <p class="eyebrow">07 — The Legacy</p>
+      <h2>Why he still inspires millions</h2>
+      <p class="legacy__intro">Long after the office and the title, what remains is a way of living — simple, disciplined, endlessly curious, and entirely devoted to others.</p>
+    </div>
+    <div class="legacy__grid">
+      <div class="legacy__item reveal"><h4>Leadership</h4><p>Led by example, never by decree — earning trust rather than demanding it.</p></div>
+      <div class="legacy__item reveal"><h4>Simplicity</h4><p>Lived without personal wealth, carrying his belongings in two suitcases for life.</p></div>
+      <div class="legacy__item reveal"><h4>Humility</h4><p>Credited teams and students before himself, even at the height of his fame.</p></div>
+      <div class="legacy__item reveal"><h4>Innovation</h4><p>Treated every failure as data, every setback as the seed of the next attempt.</p></div>
+      <div class="legacy__item reveal"><h4>Patriotism</h4><p>Measured love of country in service rendered, not sentiment expressed.</p></div>
+      <div class="legacy__item reveal"><h4>Education</h4><p>Believed teaching was his truest calling, returning to classrooms again and again.</p></div>
+      <div class="legacy__item reveal"><h4>Service</h4><p>Spent a lifetime building things — rockets, missiles, minds — for others to inherit.</p></div>
+      <div class="legacy__item reveal"><h4>Dreaming Big</h4><p>Insisted that big dreams, not small ones, are what carry nations forward.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p class="site-footer__tribute">"He taught a nation to dream — and then to build."<br>In loving memory of Dr. A. P. J. Abdul Kalam, 1931–2015.</p>
+    <p class="site-footer__meta">© 2026 A Tribute Page. Designed using HTML, CSS &amp; JavaScript.</p>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTopBtn" aria-label="Scroll back to top">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 13V3M3 8l5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
